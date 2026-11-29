@@ -1,0 +1,22 @@
+[project]
+name = "our-wardrobe-worker"
+version = "0.1.0"
+description = "Free local garment cutout worker for 我们的衣柜"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  # Keep PyMatting on a Python 3.12-compatible Numba build. Without these
+  # bounds, its very broad metadata can resolve to a 2021 release.
+  "numba>=0.62,<1",
+  "pillow>=11.0,<13",
+  "rembg[cpu]>=2.0.76,<3",
+]
+
+[project.scripts]
+wardrobe-cutout = "wardrobe_worker.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wardrobe_worker"]
