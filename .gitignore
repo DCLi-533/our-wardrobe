@@ -1,0 +1,30 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.npm-cache
+.venv
+.models
+.DS_Store
+dist
+work
+*.local
+
+# Env (added 2026-11-29 for the GitHub upload: Supabase publishable key lives in
+# .env locally; the same key ships inside the app bundle, but .env stays local)
+.env
+.env.*
+
+# Editor directories and files
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
