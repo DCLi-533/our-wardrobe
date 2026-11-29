@@ -1,0 +1,78 @@
+{
+  "pages": [
+    {
+      "path": "pages/wardrobe/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我们的衣柜"
+      }
+    },
+    {
+      "path": "pages/outfits/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "搭配灵感"
+      }
+    },
+    {
+      "path": "pages/add/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "添加衣物"
+      }
+    },
+    {
+      "path": "pages/diary/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "穿搭日记"
+      }
+    },
+    {
+      "path": "pages/profile/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/categories/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "管理分类"
+      }
+    },
+    {
+      "path": "pages/wardrobes/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "管理衣柜"
+      }
+    },
+    {
+      "path": "pages/garment/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "衣物详情"
+      }
+    },
+    {
+      "path": "pages/shared/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "共享衣柜"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "我们的衣柜",
+    "navigationBarBackgroundColor": "#FFFAF0",
+    "backgroundColor": "#FFFAF0",
+    "backgroundColorTop": "#FFFAF0",
+    "backgroundColorBottom": "#FFFAF0"
+  },
+  "h5": {
+    "title": "我们的衣柜"
+  }
+}
